@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marmalade Bay</title>
+<meta name="description" content="Make a pet, move to the seaside, and fill your home with things you love.">
+<meta property="og:title" content="Marmalade Bay">
+<meta property="og:description" content="Make a pet, move to the seaside, and fill your home with things you love.">
+<meta property="og:image" content="https://zeffirojoe.github.io/browser-games/covers/marmalade-bay.jpg">
+<meta name="theme-color" content="#2f8fa3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 13 6 2l8 6h4l8-6 2 11z' fill='%23f59a3c' stroke='%23803b1d' stroke-width='2' stroke-linejoin='round'/%3E%3Cellipse cx='16' cy='18' rx='14' ry='11.5' fill='%23f59a3c' stroke='%23803b1d' stroke-width='2'/%3E%3Cellipse cx='10' cy='17' rx='2.6' ry='3.6' fill='%2338203f'/%3E%3Cellipse cx='22' cy='17' rx='2.6' ry='3.6' fill='%2338203f'/%3E%3Cpath d='M14 21h4l-2 2z' fill='%2338203f'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-BHlJgAAv.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B0jjCcPD.css">
+</head>
+<body>
+<canvas id="view" aria-label="Marmalade Bay"></canvas>
+
+<section id="title"><h1>Marmalade <span>Bay</span></h1><button class="go" id="begin">Move in</button></section>
+
+<section id="maker" hidden aria-label="Make your pet">
+  <div class="tabs" role="tablist" aria-label="Parts" id="parts"></div>
+  <div id="choices" role="tabpanel"></div>
+  <form id="nameForm"><label for="name">Name</label><input id="name" maxlength="14" autocomplete="off" spellcheck="false" placeholder="Pip"><button type="button" class="soft" id="shuffle">Surprise me</button><button class="go" id="made">Done</button></form>
+</section>
+
+<header id="top" hidden>
+  <button id="me" aria-label="Your page"><span id="face"></span><span><b id="petName"></b><span id="lvl"></span><i class="bar" id="xp"><i></i></i></span></button>
+  <div id="needs"></div>
+  <div id="right"><output id="coins" aria-label="Coins"></output><button id="menu" class="round" aria-label="Menu"></button></div>
+</header>
+<p id="note" role="status" hidden></p>
+<nav id="bar" hidden aria-label="Things to do"></nav>
+<section id="sheet" hidden></section>
+<div id="tools" hidden></div>
+<section id="talk" hidden aria-live="polite"></section>
+<header id="hud" hidden><b id="hudL"></b><span id="hudTip" role="status"></span><b id="hudR"></b></header>
+<div id="toasts" role="status"></div>
+<dialog id="panel" aria-labelledby="panelTitle"><div class="head"><h2 id="panelTitle"></h2><button class="round" id="shut" aria-label="Close"></button></div><div id="body"></div></dialog>
+<div id="curtain" aria-hidden="true"></div>
+<noscript>This game needs JavaScript.</noscript>
+</body>
+</html>
